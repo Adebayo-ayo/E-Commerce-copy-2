@@ -77,7 +77,7 @@ const displayItem = (parameter) => {
       </div>`).join("");
 
     display.innerHTML += `
-      <div class="col-12 col-md-6 col-lg-3">
+      <div class="col-6 col-md-6 col-lg-3">
         <div class="card glass-card h-100">
 
           <!-- TOP: pictures -->
